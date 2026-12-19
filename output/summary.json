@@ -1,0 +1,117 @@
+{
+  "dataset": {
+    "students": 120,
+    "note": "Fictional sample data (seed 42)."
+  },
+  "descriptive_statistics": {
+    "study_hours_per_day": {
+      "count": 120,
+      "mean": 4.4858,
+      "median": 4.4,
+      "std": 1.9197,
+      "min": 0.5,
+      "max": 9.9
+    },
+    "attendance_percent": {
+      "count": 120,
+      "mean": 83.0092,
+      "median": 82.9,
+      "std": 10.0376,
+      "min": 56.2,
+      "max": 100.0
+    },
+    "previous_score": {
+      "count": 120,
+      "mean": 67.9342,
+      "median": 69.1,
+      "std": 14.3421,
+      "min": 35.6,
+      "max": 100.0
+    },
+    "sleep_hours": {
+      "count": 120,
+      "mean": 7.2183,
+      "median": 7.2,
+      "std": 0.9041,
+      "min": 5.0,
+      "max": 9.2
+    },
+    "final_score": {
+      "count": 120,
+      "mean": 56.3392,
+      "median": 55.65,
+      "std": 10.7131,
+      "min": 36.9,
+      "max": 87.7
+    }
+  },
+  "final_score_distribution": [
+    {
+      "range": "36.9-47.1",
+      "count": 29
+    },
+    {
+      "range": "47.1-57.2",
+      "count": 36
+    },
+    {
+      "range": "57.2-67.4",
+      "count": 33
+    },
+    {
+      "range": "67.4-77.5",
+      "count": 19
+    },
+    {
+      "range": "77.5-87.7",
+      "count": 3
+    }
+  ],
+  "correlations_with_final_score": {
+    "study_hours_per_day": 0.7669,
+    "attendance_percent": 0.2426,
+    "previous_score": 0.4397,
+    "sleep_hours": 0.0165
+  },
+  "group_comparison_extracurricular": {
+    "no": {
+      "count": 64,
+      "mean": 54.3297
+    },
+    "yes": {
+      "count": 56,
+      "mean": 58.6357
+    }
+  },
+  "simple_regression_study_hours": {
+    "slope": 4.2796,
+    "intercept": 37.1414
+  },
+  "multiple_regression": {
+    "features": [
+      "study_hours_per_day",
+      "attendance_percent",
+      "previous_score",
+      "sleep_hours",
+      "extracurricular_yes"
+    ],
+    "intercept": -16.871,
+    "coefficients": [
+      4.2798,
+      0.256,
+      0.3745,
+      0.9416,
+      1.1316
+    ],
+    "train_metrics_all_data": {
+      "mae": 2.9089,
+      "rmse": 3.7327,
+      "r2": 0.8786
+    },
+    "test_metrics_80_20_split": {
+      "mae": 3.1824,
+      "rmse": 4.0273,
+      "r2": 0.8697
+    }
+  }
+}
